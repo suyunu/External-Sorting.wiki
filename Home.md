@@ -14,3 +14,8 @@ External sorting typically uses a hybrid sort-merge strategy. In the sorting pha
 
 ![Figure 1](http://i1027.photobucket.com/albums/y338/suyunu/chart_zpsdvdi6gqv.jpg)
 
+## Input/Output
+
+`./externalSort [input_file] [output_file]`
+
+The input file contains the unsorted double precision numbers, one at a line. The first line in the input file will be the total number of numbers. The output file will contain those numbers in increasingly sorted order.
